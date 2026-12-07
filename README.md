@@ -28,8 +28,8 @@ To write a Python program to implement the Decision Tree Classifier Model for pr
 Program to implement the Decision Tree Classifier Model
 for Predicting Employee Churn.
 
-Developed by: RONALD ROSHAN AR
-Register Number: 212224060222
+Developed by: SACHIN S.B
+Register Number: 212225040353
 """
 
 import pandas as pd
